@@ -90,6 +90,8 @@ p { margin: 0; }
 .hero--full .hero__media { position: absolute; inset: 0; }
 .hero--full .hero__media img { width: 100%; height: 100%; object-fit: cover; }
 .hero--full .hero__media::after { content: ""; position: absolute; inset: 0; background: var(--hero-scrim, linear-gradient(180deg, rgba(0,0,0,.15) 0%, rgba(0,0,0,.55) 55%, rgba(0,0,0,.82) 100%)); }
+.hero--full .btn--ghost { color: var(--hero-fg, #fff); border-color: rgba(255, 255, 255, 0.5); }
+.hero--full .btn--ghost:hover { background: var(--hero-fg, #fff); color: #14120f; border-color: var(--hero-fg, #fff); }
 .hero--full .hero__body { position: relative; padding: clamp(40px, 6vw, 80px) 0 clamp(48px, 7vw, 96px); max-width: 900px; }
 .hero h1 { font-size: clamp(40px, 7vw, 92px); }
 .hero--full h1 { text-shadow: 0 2px 30px rgba(0,0,0,.25); }
