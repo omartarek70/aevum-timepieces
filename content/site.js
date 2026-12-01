@@ -35,7 +35,7 @@ const site = {
   },
   pages: {
     home: [
-      { type: 'hero', variant: 'full', eyebrow: 'Geneva · Independent since 1998', title: 'Time, made by hand.', sub: 'Four hundred watches a year, assembled by six people in a workshop above the Rhône. No quartz, no shortcuts, no waiting lists longer than a year.', image: '/images/aevum-hero.jpg', imageAlt: 'Watch movement in macro', actions: [ { label: 'Explore collections', href: '/services' }, { label: 'Book a viewing', href: '/contact', style: 'ghost' } ], meta: ['Calibre AV-01', '400 pieces a year', 'Geneva'] },
+      { type: 'hero', scene: 'watch', variant: 'full', eyebrow: 'Geneva · Independent since 1998', title: 'Time, made by hand.', sub: 'Four hundred watches a year, assembled by six people in a workshop above the Rhône. No quartz, no shortcuts, no waiting lists longer than a year.', image: '/images/aevum-hero.jpg', imageAlt: 'Watch movement in macro', actions: [ { label: 'Explore collections', href: '/services' }, { label: 'Book a viewing', href: '/contact', style: 'ghost' } ], meta: ['Calibre AV-01', '400 pieces a year', 'Geneva'] },
       { type: 'stats', items: [ { value: '1998', label: 'Maison founded' }, { value: '400', label: 'Watches a year' }, { value: '6', label: 'Watchmakers' }, { value: '72h', label: 'Power reserve' } ] },
       { type: 'cards', eyebrow: 'Collections', title: 'Four ways to read the same movement.', text: 'Every Aevum shares one calibre architecture. What changes is the case, the dial and the way light behaves on it.', action: { label: 'All collections', href: '/services' }, cols: 4, items: [
         { num: '01', title: 'Meridian', text: 'A steel dive watch rated to 300 metres, with a bezel machined from one block.', href: '/services/meridian' },
