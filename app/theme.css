@@ -17,3 +17,5 @@
   --hero-fg: #f2efe8;
   --hero-scrim: linear-gradient(180deg, rgba(11,13,16,.35) 0%, rgba(11,13,16,.55) 50%, rgba(11,13,16,.95) 100%);
 }
+
+html[data-theme="light"] { --bg:#f5f2ec;--bg-2:#ebe6dc;--fg:#14161a;--fg-soft:#2c2f35;--muted:#6b665c;--line:rgba(20,22,26,.13);--line-strong:rgba(20,22,26,.32);--accent:#8f6e3a;--accent-strong:#7a5b2c;--accent-fg:#fbf8f1;--card-bg:rgba(255,255,255,.55); }
